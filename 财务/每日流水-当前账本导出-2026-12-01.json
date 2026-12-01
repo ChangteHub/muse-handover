@@ -1,0 +1,2708 @@
+{
+ "导出时间": "2026-12-01 23:50 CST",
+ "来源": "Notion 每日流水数据库（2026-10-29 清账重启后的现行账本）",
+ "笔数": 150,
+ "说明": "余额为链尾口径逐笔递推：全部资产 + 未到助学金 2,450。最后一笔应为 2026-12-01 电费 -25（微信），余额 5482.40。",
+ "流水": [
+  {
+   "createdTime": "2026-10-29 09:08:10Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-10-29",
+   "id": "408ca87e-c6a4-816d-bd97-f6028dc77666",
+   "notion_record_created_at": {
+    "user_local": "2026-10-29T17:08:10.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-10-29T09:08:10.000Z"
+   },
+   "url": "https://app.notion.com/408ca87ec6a4816dbd97f6028dc77666",
+   "余额": 7852.79,
+   "分类": "其他",
+   "账户": "支付宝",
+   "金额": 33.33,
+   "项目": "大学班级荣誉奖金"
+  },
+  {
+   "createdTime": "2026-10-29 09:08:10Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-10-29",
+   "id": "408ca87e-c6a4-81b0-8df4-eb595cbb300d",
+   "notion_record_created_at": {
+    "user_local": "2026-10-29T17:08:10.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-10-29T09:08:10.000Z"
+   },
+   "url": "https://app.notion.com/408ca87ec6a481b08df4eb595cbb300d",
+   "余额": 7852.1,
+   "分类": "其他",
+   "账户": "微信",
+   "金额": -0.69,
+   "项目": "欠款支出"
+  },
+  {
+   "createdTime": "2026-10-29 10:06:58Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-10-29",
+   "id": "408ca87e-c6a4-81fd-bb97-fc185c6d0b66",
+   "notion_record_created_at": {
+    "user_local": "2026-10-29T18:06:58.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-10-29T10:06:58.000Z"
+   },
+   "url": "https://app.notion.com/408ca87ec6a481fdbb97fc185c6d0b66",
+   "余额": 7821.6,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -30.5,
+   "项目": "晚饭"
+  },
+  {
+   "createdTime": "2026-10-29 10:14:37Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-10-29",
+   "id": "408ca87e-c6a4-817f-9403-d1053fe3dc98",
+   "notion_record_created_at": {
+    "user_local": "2026-10-29T18:14:37.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-10-29T10:14:37.000Z"
+   },
+   "url": "https://app.notion.com/408ca87ec6a4817f9403d1053fe3dc98",
+   "余额": 7819.6,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -2,
+   "项目": "包子"
+  },
+  {
+   "createdTime": "2026-10-29 11:27:43Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-10-29",
+   "id": "408ca87e-c6a4-819f-9942-cddf382fb0df",
+   "notion_record_created_at": {
+    "user_local": "2026-10-29T19:27:43.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-10-29T11:27:43.000Z"
+   },
+   "url": "https://app.notion.com/408ca87ec6a4819f9942cddf382fb0df",
+   "余额": 7819.15,
+   "分类": "学习",
+   "账户": "微信",
+   "金额": -0.45,
+   "项目": "打印费"
+  },
+  {
+   "createdTime": "2026-10-29 16:53:05Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-10-29",
+   "id": "408ca87e-c6a4-814d-b9ec-e0eae98652be",
+   "notion_record_created_at": {
+    "user_local": "2026-10-30T00:53:05.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-10-29T16:53:05.000Z"
+   },
+   "url": "https://app.notion.com/408ca87ec6a4814db9ece0eae98652be",
+   "余额": 7790.15,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": 2.5,
+   "项目": "夜宵"
+  },
+  {
+   "createdTime": "2026-10-29 16:53:05Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-10-29",
+   "id": "408ca87e-c6a4-816d-be1c-f64c24cae989",
+   "notion_record_created_at": {
+    "user_local": "2026-10-30T00:53:05.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-10-29T16:53:05.000Z"
+   },
+   "url": "https://app.notion.com/408ca87ec6a4816dbe1cf64c24cae989",
+   "余额": 7787.65,
+   "分类": "餐饮",
+   "账户": "农信",
+   "金额": -31.5,
+   "项目": "夜宵"
+  },
+  {
+   "createdTime": "2026-10-29 17:16:19Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-10-30",
+   "id": "408ca87e-c6a4-81b7-9c9e-faecc529fcc7",
+   "notion_record_created_at": {
+    "user_local": "2026-10-30T01:16:19.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-10-29T17:16:19.000Z"
+   },
+   "url": "https://app.notion.com/408ca87ec6a481b79c9efaecc529fcc7",
+   "余额": 7780.76,
+   "分类": "餐饮",
+   "账户": "农信",
+   "金额": -9.39,
+   "项目": "买番茄"
+  },
+  {
+   "createdTime": "2026-10-29 17:29:12Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-10-30",
+   "id": "408ca87e-c6a4-817a-897e-c5dd650575d5",
+   "notion_record_created_at": {
+    "user_local": "2026-10-30T01:29:12.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-10-29T17:29:12.000Z"
+   },
+   "url": "https://app.notion.com/408ca87ec6a4817a897ec5dd650575d5",
+   "余额": 7684.02,
+   "分类": "餐饮",
+   "账户": "农信",
+   "金额": -96.74,
+   "项目": "买牛奶"
+  },
+  {
+   "createdTime": "2026-10-29 17:40:36Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-10-30",
+   "id": "408ca87e-c6a4-8116-8a14-d1801f2262e6",
+   "notion_record_created_at": {
+    "user_local": "2026-10-30T01:40:36.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-10-29T17:40:36.000Z"
+   },
+   "url": "https://app.notion.com/408ca87ec6a481168a14d1801f2262e6",
+   "余额": 7644.12,
+   "分类": "餐饮",
+   "账户": "农信",
+   "金额": -39.9,
+   "项目": "买鸭腿"
+  },
+  {
+   "createdTime": "2026-10-29 17:44:02Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-10-30",
+   "id": "408ca87e-c6a4-8166-9cf7-cd8dfbb16073",
+   "notion_record_created_at": {
+    "user_local": "2026-10-30T01:44:02.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-10-29T17:44:02.000Z"
+   },
+   "url": "https://app.notion.com/408ca87ec6a481669cf7cd8dfbb16073",
+   "余额": 7603.22,
+   "分类": "餐饮",
+   "账户": "农信",
+   "金额": -40.9,
+   "项目": "买燕麦"
+  },
+  {
+   "createdTime": "2026-10-30 05:49:26Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-10-30",
+   "id": "409ca87e-c6a4-815b-9283-ddf957d845ec",
+   "notion_record_created_at": {
+    "user_local": "2026-10-30T13:49:26.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-10-30T05:49:26.000Z"
+   },
+   "url": "https://app.notion.com/409ca87ec6a4815b9283ddf957d845ec",
+   "余额": 7603.32,
+   "分类": "其他",
+   "账户": "微信",
+   "金额": 0.1,
+   "项目": "收款"
+  },
+  {
+   "createdTime": "2026-10-30 05:49:26Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-10-30",
+   "id": "409ca87e-c6a4-81dd-b641-ef2ca5275259",
+   "notion_record_created_at": {
+    "user_local": "2026-10-30T13:49:26.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-10-30T05:49:26.000Z"
+   },
+   "url": "https://app.notion.com/409ca87ec6a481ddb641ef2ca5275259",
+   "余额": 7581.62,
+   "分类": "餐饮",
+   "账户": "支付宝",
+   "金额": -21.7,
+   "项目": "午饭"
+  },
+  {
+   "createdTime": "2026-10-30 10:03:55Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-10-30",
+   "id": "409ca87e-c6a4-8199-aa56-e2942c83b803",
+   "notion_record_created_at": {
+    "user_local": "2026-10-30T18:03:55.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-10-30T10:03:55.000Z"
+   },
+   "url": "https://app.notion.com/409ca87ec6a48199aa56e2942c83b803",
+   "余额": 7558.64,
+   "分类": "餐饮",
+   "账户": "支付宝",
+   "金额": -22.98,
+   "项目": "晚饭"
+  },
+  {
+   "createdTime": "2026-10-30 14:47:43Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-10-30",
+   "id": "409ca87e-c6a4-8192-9f41-f5dbd07e1b08",
+   "notion_record_created_at": {
+    "user_local": "2026-10-30T22:47:43.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-10-30T14:47:43.000Z"
+   },
+   "url": "https://app.notion.com/409ca87ec6a481929f41f5dbd07e1b08",
+   "余额": 7568.64,
+   "分类": "其他",
+   "账户": "微信",
+   "金额": 10,
+   "项目": "收款"
+  },
+  {
+   "createdTime": "2026-10-30 14:49:10Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-10-30",
+   "id": "409ca87e-c6a4-8100-ae76-fd8703ef9647",
+   "notion_record_created_at": {
+    "user_local": "2026-10-30T22:49:10.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-10-30T14:49:10.000Z"
+   },
+   "url": "https://app.notion.com/409ca87ec6a48100ae76fd8703ef9647",
+   "余额": 7548.64,
+   "分类": "其他",
+   "账户": "农信",
+   "金额": -20,
+   "项目": "支出"
+  },
+  {
+   "createdTime": "2026-10-30 14:51:14Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-10-30",
+   "id": "409ca87e-c6a4-81ad-a245-d422a39b6a6e",
+   "notion_record_created_at": {
+    "user_local": "2026-10-30T22:51:14.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-10-30T14:51:14.000Z"
+   },
+   "url": "https://app.notion.com/409ca87ec6a481ada245d422a39b6a6e",
+   "余额": 7545.14,
+   "分类": "餐饮",
+   "账户": "支付宝",
+   "金额": -3.5,
+   "项目": "夜宵"
+  },
+  {
+   "createdTime": "2026-10-31 02:56:56Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-10-31",
+   "id": "40aca87e-c6a4-819e-b86e-cd8db468ec74",
+   "notion_record_created_at": {
+    "user_local": "2026-10-31T10:56:56.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-10-31T02:56:56.000Z"
+   },
+   "url": "https://app.notion.com/40aca87ec6a4819eb86ecd8db468ec74",
+   "余额": 7406.14,
+   "分类": "学习",
+   "账户": "农信",
+   "金额": -134,
+   "项目": "英语考研资料"
+  },
+  {
+   "createdTime": "2026-11-01 03:24:54Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-01",
+   "id": "40bca87e-c6a4-8120-a635-cf1d7995b2b0",
+   "notion_record_created_at": {
+    "user_local": "2026-11-01T11:24:54.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-01T03:24:54.000Z"
+   },
+   "url": "https://app.notion.com/40bca87ec6a48120a635cf1d7995b2b0",
+   "余额": 6994.16,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -16.6,
+   "项目": "午饭"
+  },
+  {
+   "createdTime": "2026-11-01 03:45:39Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-01",
+   "id": "40bca87e-c6a4-8125-bc89-e4739c1a9d41",
+   "notion_record_created_at": {
+    "user_local": "2026-11-01T11:45:39.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-01T03:45:39.000Z"
+   },
+   "url": "https://app.notion.com/40bca87ec6a48125bc89e4739c1a9d41",
+   "余额": 6990.06,
+   "分类": "餐饮",
+   "账户": "农信",
+   "金额": -4.1,
+   "项目": "水果"
+  },
+  {
+   "createdTime": "2026-11-01 07:07:08Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-01",
+   "id": "40bca87e-c6a4-8169-993b-e0b3fcee4662",
+   "notion_record_created_at": {
+    "user_local": "2026-11-01T15:07:08.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-01T07:07:08.000Z"
+   },
+   "url": "https://app.notion.com/40bca87ec6a48169993be0b3fcee4662",
+   "余额": 6937.86,
+   "分类": "学习",
+   "账户": "微信",
+   "金额": -52.2,
+   "项目": "考研资料（数学）"
+  },
+  {
+   "createdTime": "2026-11-01 10:26:49Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-01",
+   "id": "40bca87e-c6a4-8189-a6a7-f597b006f758",
+   "notion_record_created_at": {
+    "user_local": "2026-11-01T18:26:49.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-01T10:26:49.000Z"
+   },
+   "url": "https://app.notion.com/40bca87ec6a48189a6a7f597b006f758",
+   "余额": 6920.76,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -17.1,
+   "项目": "晚饭"
+  },
+  {
+   "createdTime": "2026-11-01 12:29:46Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-01",
+   "id": "40bca87e-c6a4-819b-8937-cbf8bc63585e",
+   "notion_record_created_at": {
+    "user_local": "2026-11-01T20:29:46.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-01T12:29:46.000Z"
+   },
+   "url": "https://app.notion.com/40bca87ec6a4819b8937cbf8bc63585e",
+   "余额": 6912.16,
+   "分类": "餐饮",
+   "账户": "支付宝",
+   "金额": -8.6,
+   "项目": "夜宵"
+  },
+  {
+   "createdTime": "2026-11-01 12:46:14Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-01",
+   "id": "40bca87e-c6a4-8142-b9f3-fdc909a4c1b3",
+   "notion_record_created_at": {
+    "user_local": "2026-11-01T20:46:14.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-01T12:46:14.000Z"
+   },
+   "url": "https://app.notion.com/40bca87ec6a48142b9f3fdc909a4c1b3",
+   "余额": 6916.16,
+   "分类": "其他",
+   "账户": "支付宝",
+   "金额": 4,
+   "项目": "收款"
+  },
+  {
+   "createdTime": "2026-11-01 14:32:01Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-01",
+   "id": "40bca87e-c6a4-81ae-ad0e-ec8fcebf6ea8",
+   "notion_record_created_at": {
+    "user_local": "2026-11-01T22:32:01.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-01T14:32:01.000Z"
+   },
+   "url": "https://app.notion.com/40bca87ec6a481aead0eec8fcebf6ea8",
+   "余额": 6911.16,
+   "分类": "订阅",
+   "账户": "微信",
+   "金额": -5,
+   "项目": "API付费"
+  },
+  {
+   "createdTime": "2026-11-02 01:52:36Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-02",
+   "id": "40cca87e-c6a4-815d-833a-d96407644074",
+   "notion_record_created_at": {
+    "user_local": "2026-11-02T09:52:36.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-02T01:52:36.000Z"
+   },
+   "url": "https://app.notion.com/40cca87ec6a4815d833ad96407644074",
+   "余额": 6909.16,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -2,
+   "项目": "早饭鸡蛋"
+  },
+  {
+   "createdTime": "2026-11-02 03:17:19Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-02",
+   "id": "40cca87e-c6a4-81b9-a190-ef0ad2725b8d",
+   "notion_record_created_at": {
+    "user_local": "2026-11-02T11:17:19.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-02T03:17:19.000Z"
+   },
+   "url": "https://app.notion.com/40cca87ec6a481b9a190ef0ad2725b8d",
+   "余额": 6907.06,
+   "分类": "生活",
+   "账户": "微信",
+   "金额": -2.1,
+   "项目": "打印费"
+  },
+  {
+   "createdTime": "2026-11-02 05:44:12Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-02",
+   "id": "40cca87e-c6a4-816e-b73c-c121b507e4d3",
+   "notion_record_created_at": {
+    "user_local": "2026-11-02T13:44:12.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-02T05:44:12.000Z"
+   },
+   "url": "https://app.notion.com/40cca87ec6a4816eb73cc121b507e4d3",
+   "余额": 6814.12,
+   "分类": "餐饮",
+   "账户": "农信",
+   "金额": -92.94,
+   "项目": "鸡胸肉33袋（鲨鱼菲特）"
+  },
+  {
+   "createdTime": "2026-11-02 08:27:16Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-02",
+   "id": "40cca87e-c6a4-81b2-8e43-c6be3d2433f1",
+   "notion_record_created_at": {
+    "user_local": "2026-11-02T16:27:16.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-02T08:27:16.000Z"
+   },
+   "url": "https://app.notion.com/40cca87ec6a481b28e43c6be3d2433f1",
+   "余额": 6813.93,
+   "分类": "生活",
+   "账户": "招商",
+   "金额": -0.19,
+   "项目": "牙线"
+  },
+  {
+   "createdTime": "2026-11-02 08:58:44Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-02",
+   "id": "40cca87e-c6a4-81e4-8759-e64950dbc23c",
+   "notion_record_created_at": {
+    "user_local": "2026-11-02T16:58:44.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-02T08:58:44.000Z"
+   },
+   "url": "https://app.notion.com/40cca87ec6a481e48759e64950dbc23c",
+   "余额": 6810.63,
+   "分类": "生活",
+   "账户": "微信",
+   "金额": -3.3,
+   "项目": "打印费"
+  },
+  {
+   "createdTime": "2026-11-02 09:53:19Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-02",
+   "id": "40cca87e-c6a4-81b9-9097-debd8dbc9afd",
+   "notion_record_created_at": {
+    "user_local": "2026-11-02T17:53:19.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-02T09:53:19.000Z"
+   },
+   "url": "https://app.notion.com/40cca87ec6a481b99097debd8dbc9afd",
+   "余额": 6777.63,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -33,
+   "项目": "晚饭（鸡公煲·放纵餐）"
+  },
+  {
+   "createdTime": "2026-11-02 09:57:23Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-02",
+   "id": "40cca87e-c6a4-8187-9153-f3a37d1a1f95",
+   "notion_record_created_at": {
+    "user_local": "2026-11-02T17:57:23.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-02T09:57:23.000Z"
+   },
+   "url": "https://app.notion.com/40cca87ec6a481879153f3a37d1a1f95",
+   "余额": 6767.63,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -10,
+   "项目": "奶茶"
+  },
+  {
+   "createdTime": "2026-11-02 13:08:16Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-02",
+   "id": "40cca87e-c6a4-81fa-9bb5-eed1dcb96f45",
+   "notion_record_created_at": {
+    "user_local": "2026-11-02T21:08:16.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-02T13:08:16.000Z"
+   },
+   "url": "https://app.notion.com/40cca87ec6a481fa9bb5eed1dcb96f45",
+   "余额": 6745.43,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -22.2,
+   "项目": "夜宵"
+  },
+  {
+   "createdTime": "2026-11-02 16:18:09Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-03",
+   "id": "40cca87e-c6a4-8105-82af-c2e61bc0470e",
+   "notion_record_created_at": {
+    "user_local": "2026-11-03T00:18:09.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-02T16:18:09.000Z"
+   },
+   "url": "https://app.notion.com/40cca87ec6a4810582afc2e61bc0470e",
+   "余额": 6729.53,
+   "分类": "生活",
+   "账户": "微信",
+   "金额": -15.9,
+   "项目": "笔"
+  },
+  {
+   "createdTime": "2026-11-03 09:57:03Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-03",
+   "id": "40dca87e-c6a4-81e1-b7c8-f3f57270e0d0",
+   "notion_record_created_at": {
+    "user_local": "2026-11-03T17:57:03.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-03T09:57:03.000Z"
+   },
+   "url": "https://app.notion.com/40dca87ec6a481e1b7c8f3f57270e0d0",
+   "余额": 6729.03,
+   "分类": "其他",
+   "账户": "微信",
+   "金额": 11,
+   "项目": "收款"
+  },
+  {
+   "createdTime": "2026-11-03 09:57:32Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-03",
+   "id": "40dca87e-c6a4-81ea-b9b1-ebf53a8616b1",
+   "notion_record_created_at": {
+    "user_local": "2026-11-03T17:57:32.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-03T09:57:32.000Z"
+   },
+   "url": "https://app.notion.com/40dca87ec6a481eab9b1ebf53a8616b1",
+   "余额": 6700.43,
+   "分类": "餐饮",
+   "账户": "农信",
+   "金额": -28.6,
+   "项目": "晚饭"
+  },
+  {
+   "createdTime": "2026-11-03 23:50:18Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-04",
+   "id": "40dca87e-c6a4-81fe-b726-cb53e523fdd0",
+   "notion_record_created_at": {
+    "user_local": "2026-11-04T07:50:18.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-03T23:50:18.000Z"
+   },
+   "url": "https://app.notion.com/40dca87ec6a481feb726cb53e523fdd0",
+   "余额": 6690.43,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -10,
+   "项目": "吃面"
+  },
+  {
+   "createdTime": "2026-11-04 03:52:16Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-04",
+   "id": "40eca87e-c6a4-817f-a116-d61d73e643b3",
+   "notion_record_created_at": {
+    "user_local": "2026-11-04T11:52:16.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-04T03:52:16.000Z"
+   },
+   "url": "https://app.notion.com/40eca87ec6a4817fa116d61d73e643b3",
+   "余额": 6680.43,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -10,
+   "项目": "午饭"
+  },
+  {
+   "createdTime": "2026-11-04 04:40:27Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-04",
+   "id": "40eca87e-c6a4-81c2-8ac2-e76ac6268b4b",
+   "notion_record_created_at": {
+    "user_local": "2026-11-04T12:40:27.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-04T04:40:27.000Z"
+   },
+   "url": "https://app.notion.com/40eca87ec6a481c28ac2e76ac6268b4b",
+   "余额": 6660.43,
+   "分类": "生活",
+   "账户": "微信",
+   "金额": -20,
+   "项目": "电费"
+  },
+  {
+   "createdTime": "2026-11-04 05:50:10Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-04",
+   "id": "40eca87e-c6a4-81c5-8d4a-f469d35d5993",
+   "notion_record_created_at": {
+    "user_local": "2026-11-04T13:50:10.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-04T05:50:10.000Z"
+   },
+   "url": "https://app.notion.com/40eca87ec6a481c58d4af469d35d5993",
+   "余额": 6658.43,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -2,
+   "项目": "矿泉水"
+  },
+  {
+   "createdTime": "2026-11-04 09:07:11Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-04",
+   "id": "40eca87e-c6a4-815a-ba7b-c93cd1add06a",
+   "notion_record_created_at": {
+    "user_local": "2026-11-04T17:07:11.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-04T09:07:11.000Z"
+   },
+   "url": "https://app.notion.com/40eca87ec6a4815aba7bc93cd1add06a",
+   "余额": 6645.06,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -13.37,
+   "项目": "晚饭"
+  },
+  {
+   "createdTime": "2026-11-05 02:18:53Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-04",
+   "id": "40fca87e-c6a4-81fd-b376-c06709e05235",
+   "notion_record_created_at": {
+    "user_local": "2026-11-05T10:18:53.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-05T02:18:53.000Z"
+   },
+   "url": "https://app.notion.com/40fca87ec6a481fdb376c06709e05235",
+   "余额": 6636.86,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -8.2,
+   "项目": "夜宵"
+  },
+  {
+   "createdTime": "2026-11-05 04:01:14Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-05",
+   "id": "40fca87e-c6a4-8156-a68c-ed2bf76d029e",
+   "notion_record_created_at": {
+    "user_local": "2026-11-05T12:01:14.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-05T04:01:14.000Z"
+   },
+   "url": "https://app.notion.com/40fca87ec6a48156a68ced2bf76d029e",
+   "余额": 6626.96,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -9.9,
+   "项目": "午饭"
+  },
+  {
+   "createdTime": "2026-11-05 06:53:28Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-05",
+   "id": "40fca87e-c6a4-814f-8604-c1f35d899a7f",
+   "notion_record_created_at": {
+    "user_local": "2026-11-05T14:53:28.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-05T06:53:28.000Z"
+   },
+   "url": "https://app.notion.com/40fca87ec6a4814f8604c1f35d899a7f",
+   "余额": 6635.56,
+   "分类": "其他",
+   "账户": "支付宝",
+   "金额": 8.6,
+   "项目": "退款"
+  },
+  {
+   "createdTime": "2026-11-05 08:54:35Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-05",
+   "id": "40fca87e-c6a4-81f1-9f7b-fca51f5ff166",
+   "notion_record_created_at": {
+    "user_local": "2026-11-05T16:54:35.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-05T08:54:35.000Z"
+   },
+   "url": "https://app.notion.com/40fca87ec6a481f19f7bfca51f5ff166",
+   "余额": 6632.06,
+   "分类": "生活",
+   "账户": "支付宝",
+   "金额": -3.5,
+   "项目": "洗衣服"
+  },
+  {
+   "createdTime": "2026-11-05 09:00:30Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-05",
+   "id": "40fca87e-c6a4-81d7-915a-fce3f87fe122",
+   "notion_record_created_at": {
+    "user_local": "2026-11-05T17:00:30.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-05T09:00:30.000Z"
+   },
+   "url": "https://app.notion.com/40fca87ec6a481d7915afce3f87fe122",
+   "余额": 6618.69,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -13.37,
+   "项目": "晚饭"
+  },
+  {
+   "createdTime": "2026-11-05 10:06:50Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-05",
+   "id": "40fca87e-c6a4-8157-b215-ea66baba32b3",
+   "notion_record_created_at": {
+    "user_local": "2026-11-05T18:06:50.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-05T10:06:50.000Z"
+   },
+   "url": "https://app.notion.com/40fca87ec6a48157b215ea66baba32b3",
+   "余额": 6608.69,
+   "分类": "生活",
+   "账户": "微信",
+   "金额": -10,
+   "项目": "水费"
+  },
+  {
+   "createdTime": "2026-11-05 12:42:36Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-05",
+   "id": "40fca87e-c6a4-81f4-8c21-ed951b857fe1",
+   "notion_record_created_at": {
+    "user_local": "2026-11-05T20:42:36.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-05T12:42:36.000Z"
+   },
+   "url": "https://app.notion.com/40fca87ec6a481f48c21ed951b857fe1",
+   "余额": 6592.69,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -16,
+   "项目": "夜宵"
+  },
+  {
+   "createdTime": "2026-11-05 12:46:27Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-05",
+   "id": "40fca87e-c6a4-81dc-882a-cd953efa1c1d",
+   "notion_record_created_at": {
+    "user_local": "2026-11-05T20:46:27.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-05T12:46:27.000Z"
+   },
+   "url": "https://app.notion.com/40fca87ec6a481dc882acd953efa1c1d",
+   "余额": 6582.79,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -9.9,
+   "项目": "夜宵"
+  },
+  {
+   "createdTime": "2026-11-07 09:32:35Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-07",
+   "id": "411ca87e-c6a4-81ec-96cd-c19d8adc1e3e",
+   "notion_record_created_at": {
+    "user_local": "2026-11-07T17:32:35.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-07T09:32:35.000Z"
+   },
+   "url": "https://app.notion.com/411ca87ec6a481ec96cdc19d8adc1e3e",
+   "余额": 6485.16,
+   "分类": "餐饮",
+   "账户": "农信",
+   "金额": -16.6,
+   "项目": "晚饭"
+  },
+  {
+   "createdTime": "2026-11-07 12:55:22Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-07",
+   "id": "411ca87e-c6a4-8169-afcc-dcb36b382e8b",
+   "notion_record_created_at": {
+    "user_local": "2026-11-07T20:55:22.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-07T12:55:22.000Z"
+   },
+   "url": "https://app.notion.com/411ca87ec6a48169afccdcb36b382e8b",
+   "余额": 6453.36,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -31.8,
+   "项目": "夜宵"
+  },
+  {
+   "createdTime": "2026-11-08 03:27:06Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-08",
+   "id": "412ca87e-c6a4-810a-a40a-fd6d63b29f95",
+   "notion_record_created_at": {
+    "user_local": "2026-11-08T11:27:06.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-08T03:27:06.000Z"
+   },
+   "url": "https://app.notion.com/412ca87ec6a4810aa40afd6d63b29f95",
+   "余额": 6441.33,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -12.03,
+   "项目": "午饭"
+  },
+  {
+   "createdTime": "2026-11-08 11:34:49Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-08",
+   "id": "412ca87e-c6a4-81c2-a3d4-d2b51557b0bd",
+   "notion_record_created_at": {
+    "user_local": "2026-11-08T19:34:49.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-08T11:34:49.000Z"
+   },
+   "url": "https://app.notion.com/412ca87ec6a481c2a3d4d2b51557b0bd",
+   "余额": 6422.33,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -19,
+   "项目": "晚饭"
+  },
+  {
+   "createdTime": "2026-11-08 23:51:47Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-09",
+   "id": "412ca87e-c6a4-81c0-a1d0-c03f54963ece",
+   "notion_record_created_at": {
+    "user_local": "2026-11-09T07:51:47.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-08T23:51:47.000Z"
+   },
+   "url": "https://app.notion.com/412ca87ec6a481c0a1d0c03f54963ece",
+   "余额": 6420.33,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -2,
+   "项目": "鸡蛋"
+  },
+  {
+   "createdTime": "2026-11-09 02:47:00Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-09",
+   "id": "413ca87e-c6a4-8164-b833-e689c1c8b031",
+   "notion_record_created_at": {
+    "user_local": "2026-11-09T10:47:00.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-09T02:47:00.000Z"
+   },
+   "url": "https://app.notion.com/413ca87ec6a48164b833e689c1c8b031",
+   "余额": 6409.37,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -10.96,
+   "项目": "午饭"
+  },
+  {
+   "createdTime": "2026-11-09 10:48:08Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-09",
+   "id": "413ca87e-c6a4-813b-8b38-dbfe43c0c966",
+   "notion_record_created_at": {
+    "user_local": "2026-11-09T18:48:08.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-09T10:48:08.000Z"
+   },
+   "url": "https://app.notion.com/413ca87ec6a4813b8b38dbfe43c0c966",
+   "余额": 6406.07,
+   "分类": "学习",
+   "账户": "微信",
+   "金额": -3.3,
+   "项目": "打印费"
+  },
+  {
+   "createdTime": "2026-11-09 12:03:32Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-09",
+   "id": "413ca87e-c6a4-815c-ae7f-edc3427adad9",
+   "notion_record_created_at": {
+    "user_local": "2026-11-09T20:03:32.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-09T12:03:32.000Z"
+   },
+   "url": "https://app.notion.com/413ca87ec6a4815cae7fedc3427adad9",
+   "余额": 6384.15,
+   "分类": "餐饮",
+   "账户": "农信",
+   "金额": -21.92,
+   "项目": "炸鸡腿"
+  },
+  {
+   "createdTime": "2026-11-10 11:38:10Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-10",
+   "id": "414ca87e-c6a4-813d-ac20-e0879c4c5dfa",
+   "notion_record_created_at": {
+    "user_local": "2026-11-10T19:38:10.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-10T11:38:10.000Z"
+   },
+   "url": "https://app.notion.com/414ca87ec6a4813dac20e0879c4c5dfa",
+   "余额": 6336.39,
+   "分类": "餐饮",
+   "账户": "支付宝",
+   "金额": -16,
+   "项目": "猪脚饭"
+  },
+  {
+   "createdTime": "2026-11-10 11:39:52Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-10",
+   "id": "414ca87e-c6a4-81f1-be82-fce0791ea8ee",
+   "notion_record_created_at": {
+    "user_local": "2026-11-10T19:39:52.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-10T11:39:52.000Z"
+   },
+   "url": "https://app.notion.com/414ca87ec6a481f1be82fce0791ea8ee",
+   "余额": 6334.39,
+   "分类": "餐饮",
+   "账户": "支付宝",
+   "金额": -2,
+   "项目": "包子"
+  },
+  {
+   "createdTime": "2026-11-10 13:33:27Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-10",
+   "id": "414ca87e-c6a4-8164-801e-e8c435ff292e",
+   "notion_record_created_at": {
+    "user_local": "2026-11-10T21:33:27.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-10T13:33:27.000Z"
+   },
+   "url": "https://app.notion.com/414ca87ec6a48164801ee8c435ff292e",
+   "余额": 6315.14,
+   "分类": "餐饮",
+   "账户": "支付宝",
+   "金额": -19.25,
+   "项目": "夜宵"
+  },
+  {
+   "createdTime": "2026-11-11 02:59:40Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-11",
+   "id": "415ca87e-c6a4-8106-8a16-feffc63f4f39",
+   "notion_record_created_at": {
+    "user_local": "2026-11-11T10:59:40.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-11T02:59:40.000Z"
+   },
+   "url": "https://app.notion.com/415ca87ec6a481068a16feffc63f4f39",
+   "余额": 6297.76,
+   "分类": "餐饮",
+   "账户": "支付宝",
+   "金额": -17.38,
+   "项目": "午饭"
+  },
+  {
+   "createdTime": "2026-11-12 08:42:55Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-12",
+   "id": "416ca87e-c6a4-8182-929e-d3756dd04630",
+   "notion_record_created_at": {
+    "user_local": "2026-11-12T16:42:55.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-12T08:42:55.000Z"
+   },
+   "url": "https://app.notion.com/416ca87ec6a48182929ed3756dd04630",
+   "余额": 6255.34,
+   "分类": "餐饮",
+   "账户": "支付宝",
+   "金额": -15.35,
+   "项目": "晚饭"
+  },
+  {
+   "createdTime": "2026-11-12 09:15:08Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-12",
+   "id": "416ca87e-c6a4-8166-be50-c7d7be398d0b",
+   "notion_record_created_at": {
+    "user_local": "2026-11-12T17:15:08.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-12T09:15:08.000Z"
+   },
+   "url": "https://app.notion.com/416ca87ec6a48166be50c7d7be398d0b",
+   "余额": 6254.84,
+   "分类": "学习",
+   "账户": "招商",
+   "金额": -0.5,
+   "项目": "打印费"
+  },
+  {
+   "createdTime": "2026-11-12 12:34:54Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-12",
+   "id": "416ca87e-c6a4-8175-b26d-c57740774879",
+   "notion_record_created_at": {
+    "user_local": "2026-11-12T20:34:54.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-12T12:34:54.000Z"
+   },
+   "url": "https://app.notion.com/416ca87ec6a48175b26dc57740774879",
+   "余额": 6253.62,
+   "分类": "餐饮",
+   "账户": "支付宝",
+   "金额": -1.22,
+   "项目": "冰淇淋"
+  },
+  {
+   "createdTime": "2026-11-12 12:34:54Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-12",
+   "id": "416ca87e-c6a4-8177-9c36-dc1125d475a2",
+   "notion_record_created_at": {
+    "user_local": "2026-11-12T20:34:54.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-12T12:34:54.000Z"
+   },
+   "url": "https://app.notion.com/416ca87ec6a481779c36dc1125d475a2",
+   "余额": 6243.62,
+   "分类": "餐饮",
+   "账户": "支付宝",
+   "金额": -10,
+   "项目": "夜宵"
+  },
+  {
+   "createdTime": "2026-11-13 04:29:30Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-13",
+   "id": "417ca87e-c6a4-8180-8558-c2db903c75b4",
+   "notion_record_created_at": {
+    "user_local": "2026-11-13T12:29:30.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-13T04:29:30.000Z"
+   },
+   "url": "https://app.notion.com/417ca87ec6a481808558c2db903c75b4",
+   "余额": 6238.62,
+   "分类": "餐饮",
+   "账户": "农信",
+   "金额": -5,
+   "项目": "椰子水"
+  },
+  {
+   "createdTime": "2026-11-13 04:30:42Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-13",
+   "id": "417ca87e-c6a4-81a9-a51f-eef146cba4e2",
+   "notion_record_created_at": {
+    "user_local": "2026-11-13T12:30:42.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-13T04:30:42.000Z"
+   },
+   "url": "https://app.notion.com/417ca87ec6a481a9a51feef146cba4e2",
+   "余额": 6226.99,
+   "分类": "餐饮",
+   "账户": "招商",
+   "金额": -11.63,
+   "项目": "午饭"
+  },
+  {
+   "createdTime": "2026-11-13 08:58:41Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-13",
+   "id": "417ca87e-c6a4-8166-a3b7-c955980bfa6b",
+   "notion_record_created_at": {
+    "user_local": "2026-11-13T16:58:41.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-13T08:58:41.000Z"
+   },
+   "url": "https://app.notion.com/417ca87ec6a48166a3b7c955980bfa6b",
+   "余额": 6201.99,
+   "分类": "生活",
+   "账户": "农信",
+   "金额": -25,
+   "项目": "剪头发"
+  },
+  {
+   "createdTime": "2026-11-13 08:59:51Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-13",
+   "id": "417ca87e-c6a4-8154-a810-c3542308b9f7",
+   "notion_record_created_at": {
+    "user_local": "2026-11-13T16:59:51.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-13T08:59:51.000Z"
+   },
+   "url": "https://app.notion.com/417ca87ec6a48154a810c3542308b9f7",
+   "余额": 6185.39,
+   "分类": "餐饮",
+   "账户": "农信",
+   "金额": -16.6,
+   "项目": "晚餐"
+  },
+  {
+   "createdTime": "2026-11-13 09:22:43Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-13",
+   "id": "417ca87e-c6a4-81d5-9085-fdad437b5d95",
+   "notion_record_created_at": {
+    "user_local": "2026-11-13T17:22:43.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-13T09:22:43.000Z"
+   },
+   "url": "https://app.notion.com/417ca87ec6a481d59085fdad437b5d95",
+   "余额": 6181.89,
+   "分类": "餐饮",
+   "账户": "农信",
+   "金额": -3.5,
+   "项目": "冰激凌"
+  },
+  {
+   "createdTime": "2026-11-13 11:52:54Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-13",
+   "id": "417ca87e-c6a4-811f-b7b4-de0518e1b3c2",
+   "notion_record_created_at": {
+    "user_local": "2026-11-13T19:52:54.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-13T11:52:54.000Z"
+   },
+   "url": "https://app.notion.com/417ca87ec6a4811fb7b4de0518e1b3c2",
+   "余额": 6167.18,
+   "分类": "餐饮",
+   "账户": "农信",
+   "金额": -14.71,
+   "项目": "夜宵"
+  },
+  {
+   "createdTime": "2026-11-15 07:09:32Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-15",
+   "id": "419ca87e-c6a4-81de-93e0-db243fbae86b",
+   "notion_record_created_at": {
+    "user_local": "2026-11-15T15:09:32.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-15T07:09:32.000Z"
+   },
+   "url": "https://app.notion.com/419ca87ec6a481de93e0db243fbae86b",
+   "余额": 6111.1,
+   "分类": "餐饮",
+   "账户": "农信",
+   "金额": -9,
+   "项目": "奶茶"
+  },
+  {
+   "createdTime": "2026-11-15 13:25:29Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-15",
+   "id": "419ca87e-c6a4-810f-a0c1-f9769e32b19d",
+   "notion_record_created_at": {
+    "user_local": "2026-11-15T21:25:29.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-15T13:25:29.000Z"
+   },
+   "url": "https://app.notion.com/419ca87ec6a4810fa0c1f9769e32b19d",
+   "余额": 6091.99,
+   "分类": "餐饮",
+   "账户": "中农",
+   "金额": -19.11,
+   "项目": "晚饭"
+  },
+  {
+   "createdTime": "2026-11-15 14:24:21Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-15",
+   "id": "419ca87e-c6a4-8147-9135-c4bc2a83875f",
+   "notion_record_created_at": {
+    "user_local": "2026-11-15T22:24:21.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-15T14:24:21.000Z"
+   },
+   "url": "https://app.notion.com/419ca87ec6a481479135c4bc2a83875f",
+   "余额": 6087.99,
+   "分类": "餐饮",
+   "账户": "农信",
+   "金额": -4,
+   "项目": "夜宵"
+  },
+  {
+   "createdTime": "2026-11-15 18:21:30Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-16",
+   "id": "419ca87e-c6a4-81b1-860f-e8de322a0694",
+   "notion_record_created_at": {
+    "user_local": "2026-11-16T02:21:30.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-15T18:21:30.000Z"
+   },
+   "url": "https://app.notion.com/419ca87ec6a481b1860fe8de322a0694",
+   "余额": 6092.03,
+   "分类": "其他",
+   "账户": "其他",
+   "金额": 4.04,
+   "项目": "Buff 赚的"
+  },
+  {
+   "createdTime": "2026-11-15 23:52:55Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-16",
+   "id": "419ca87e-c6a4-8180-9709-dc57fd4aad2f",
+   "notion_record_created_at": {
+    "user_local": "2026-11-16T07:52:55.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-15T23:52:55.000Z"
+   },
+   "url": "https://app.notion.com/419ca87ec6a481809709dc57fd4aad2f",
+   "余额": 6090.03,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -2,
+   "项目": "鸡蛋"
+  },
+  {
+   "createdTime": "2026-11-16 04:08:09Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-16",
+   "id": "41aca87e-c6a4-8106-a117-f5de524ac4d7",
+   "notion_record_created_at": {
+    "user_local": "2026-11-16T12:08:09.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-16T04:08:09.000Z"
+   },
+   "url": "https://app.notion.com/41aca87ec6a48106a117f5de524ac4d7",
+   "余额": 6080.03,
+   "分类": "生活",
+   "账户": "微信",
+   "金额": -10,
+   "项目": "水费"
+  },
+  {
+   "createdTime": "2026-11-16 04:16:40Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-16",
+   "id": "41aca87e-c6a4-81ab-8099-e63c8adcd2fb",
+   "notion_record_created_at": {
+    "user_local": "2026-11-16T12:16:40.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-16T04:16:40.000Z"
+   },
+   "url": "https://app.notion.com/41aca87ec6a481ab8099e63c8adcd2fb",
+   "余额": 6074.18,
+   "分类": "其他",
+   "账户": "微信",
+   "金额": -5.85,
+   "项目": "维生素C片"
+  },
+  {
+   "createdTime": "2026-11-16 08:29:49Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-16",
+   "id": "41aca87e-c6a4-8179-a4e1-def9c087cbae",
+   "notion_record_created_at": {
+    "user_local": "2026-11-16T16:29:49.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-16T08:29:49.000Z"
+   },
+   "url": "https://app.notion.com/41aca87ec6a48179a4e1def9c087cbae",
+   "余额": 6045.38,
+   "分类": "餐饮",
+   "账户": "支付宝",
+   "金额": -28.8,
+   "项目": "花雕醉鸡（放纵餐）"
+  },
+  {
+   "createdTime": "2026-11-16 09:28:32Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-16",
+   "id": "41aca87e-c6a4-81e5-9f5a-c042e76503fd",
+   "notion_record_created_at": {
+    "user_local": "2026-11-16T17:28:32.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-16T09:28:32.000Z"
+   },
+   "url": "https://app.notion.com/41aca87ec6a481e59f5ac042e76503fd",
+   "余额": 6040.38,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -5,
+   "项目": "梅菜扣肉饼（加餐）"
+  },
+  {
+   "createdTime": "2026-11-16 09:42:31Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-16",
+   "id": "41aca87e-c6a4-8150-813f-ec6131122133",
+   "notion_record_created_at": {
+    "user_local": "2026-11-16T17:42:31.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-16T09:42:31.000Z"
+   },
+   "url": "https://app.notion.com/41aca87ec6a48150813fec6131122133",
+   "余额": 6026.48,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -13.9,
+   "项目": "生鸡蛋（15个）"
+  },
+  {
+   "createdTime": "2026-11-16 09:45:12Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-16",
+   "id": "41aca87e-c6a4-8179-a105-cf57dfb97dab",
+   "notion_record_created_at": {
+    "user_local": "2026-11-16T17:45:12.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-16T09:45:12.000Z"
+   },
+   "url": "https://app.notion.com/41aca87ec6a48179a105cf57dfb97dab",
+   "余额": 5995.88,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -30.6,
+   "项目": "生鸡蛋（金咕虫草蛋50枚）"
+  },
+  {
+   "createdTime": "2026-11-16 10:15:18Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-16",
+   "id": "41aca87e-c6a4-81fa-ad8a-c361e03b97b4",
+   "notion_record_created_at": {
+    "user_local": "2026-11-16T18:15:18.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-16T10:15:18.000Z"
+   },
+   "url": "https://app.notion.com/41aca87ec6a481faad8ac361e03b97b4",
+   "余额": 5991.78,
+   "分类": "学习",
+   "账户": "微信",
+   "金额": -4.1,
+   "项目": "打印费"
+  },
+  {
+   "createdTime": "2026-11-17 03:23:42Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-16",
+   "id": "41bca87e-c6a4-81cb-8c27-eb2de3e84603",
+   "notion_record_created_at": {
+    "user_local": "2026-11-17T11:23:42.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-17T03:23:42.000Z"
+   },
+   "url": "https://app.notion.com/41bca87ec6a481cb8c27eb2de3e84603",
+   "余额": 5979.78,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -12,
+   "项目": "夜宵"
+  },
+  {
+   "createdTime": "2026-11-17 03:40:06Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-17",
+   "id": "41bca87e-c6a4-81e8-bcda-e9a2df788797",
+   "notion_record_created_at": {
+    "user_local": "2026-11-17T11:40:06.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-17T03:40:06.000Z"
+   },
+   "url": "https://app.notion.com/41bca87ec6a481e8bcdae9a2df788797",
+   "余额": 5939.78,
+   "分类": "生活",
+   "账户": "其他",
+   "金额": -40,
+   "项目": "话费（移动预存扣减）"
+  },
+  {
+   "createdTime": "2026-11-17 03:43:16Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-17",
+   "id": "41bca87e-c6a4-81fd-813f-df36c2d823d9",
+   "notion_record_created_at": {
+    "user_local": "2026-11-17T11:43:16.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-17T03:43:16.000Z"
+   },
+   "url": "https://app.notion.com/41bca87ec6a481fd813fdf36c2d823d9",
+   "余额": 5939.77,
+   "分类": "其他",
+   "账户": "其他",
+   "金额": -0.01,
+   "项目": "Buff 余额校准"
+  },
+  {
+   "createdTime": "2026-11-18 11:33:37Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-17",
+   "id": "41cca87e-c6a4-8171-8d6e-f5d031d463b2",
+   "notion_record_created_at": {
+    "user_local": "2026-11-18T19:33:37.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-18T11:33:37.000Z"
+   },
+   "url": "https://app.notion.com/41cca87ec6a481718d6ef5d031d463b2",
+   "余额": 6268.21,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -21.16,
+   "项目": "夜宵（11-17晚）"
+  },
+  {
+   "createdTime": "2026-11-18 01:25:57Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-18",
+   "id": "41cca87e-c6a4-8126-93ae-cb715b21401f",
+   "notion_record_created_at": {
+    "user_local": "2026-11-18T09:25:57.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-18T01:25:57.000Z"
+   },
+   "url": "https://app.notion.com/41cca87ec6a4812693aecb715b21401f",
+   "余额": 6139.77,
+   "分类": "其他",
+   "账户": "微信",
+   "金额": 200,
+   "项目": "生日红包"
+  },
+  {
+   "createdTime": "2026-11-18 03:32:58Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-18",
+   "id": "41cca87e-c6a4-81e9-96b8-d6aad5c59109",
+   "notion_record_created_at": {
+    "user_local": "2026-11-18T11:32:58.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-18T03:32:58.000Z"
+   },
+   "url": "https://app.notion.com/41cca87ec6a481e996b8d6aad5c59109",
+   "余额": 6339.77,
+   "分类": "其他",
+   "账户": "微信",
+   "金额": 200,
+   "项目": "生日红包"
+  },
+  {
+   "createdTime": "2026-11-18 04:32:15Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-18",
+   "id": "41cca87e-c6a4-81e0-8bdd-ce0e5f2cb382",
+   "notion_record_created_at": {
+    "user_local": "2026-11-18T12:32:15.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-18T04:32:15.000Z"
+   },
+   "url": "https://app.notion.com/41cca87ec6a481e08bddce0e5f2cb382",
+   "余额": 6317.37,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -22.4,
+   "项目": "蒜蓉鲜椒酱（川娃子0脂，3瓶）"
+  },
+  {
+   "createdTime": "2026-11-18 10:20:09Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-18",
+   "id": "41cca87e-c6a4-8178-866c-c5a1045ba657",
+   "notion_record_created_at": {
+    "user_local": "2026-11-18T18:20:09.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-18T10:20:09.000Z"
+   },
+   "url": "https://app.notion.com/41cca87ec6a48178866cc5a1045ba657",
+   "余额": 6289.37,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -28,
+   "项目": "生日餐（辣子鸡+三鲜汤）"
+  },
+  {
+   "createdTime": "2026-11-18 11:34:08Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-18",
+   "id": "41cca87e-c6a4-81df-b2d8-ea7397f4ab8c",
+   "notion_record_created_at": {
+    "user_local": "2026-11-18T19:34:08.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-18T11:34:08.000Z"
+   },
+   "url": "https://app.notion.com/41cca87ec6a481dfb2d8ea7397f4ab8c",
+   "余额": 6229.31,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -38.9,
+   "项目": "烤串+蛋糕（生日加餐）"
+  },
+  {
+   "createdTime": "2026-11-18 11:41:08Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-18",
+   "id": "41cca87e-c6a4-81d6-9ef4-fd3c851c35aa",
+   "notion_record_created_at": {
+    "user_local": "2026-11-18T19:41:08.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-18T11:41:08.000Z"
+   },
+   "url": "https://app.notion.com/41cca87ec6a481d69ef4fd3c851c35aa",
+   "余额": 6230.37,
+   "分类": "其他",
+   "账户": "其他",
+   "金额": 1.06,
+   "项目": "Buff余额校准"
+  },
+  {
+   "createdTime": "2026-11-20 03:18:56Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-20",
+   "id": "41eca87e-c6a4-81a6-a0ef-d5979e4ebfaf",
+   "notion_record_created_at": {
+    "user_local": "2026-11-20T11:18:56.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-20T03:18:56.000Z"
+   },
+   "url": "https://app.notion.com/41eca87ec6a481a6a0efd5979e4ebfaf",
+   "余额": 6181.54,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -11.44,
+   "项目": "午饭"
+  },
+  {
+   "createdTime": "2026-11-20 08:41:53Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-20",
+   "id": "41eca87e-c6a4-8198-9049-d77ecd37e9d1",
+   "notion_record_created_at": {
+    "user_local": "2026-11-20T16:41:53.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-20T08:41:53.000Z"
+   },
+   "url": "https://app.notion.com/41eca87ec6a481989049d77ecd37e9d1",
+   "余额": 6170.1,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -11.44,
+   "项目": "晚饭"
+  },
+  {
+   "createdTime": "2026-11-20 13:26:54Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-20",
+   "id": "41eca87e-c6a4-818f-ade7-dce5ad1d44b7",
+   "notion_record_created_at": {
+    "user_local": "2026-11-20T21:26:54.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-20T13:26:54.000Z"
+   },
+   "url": "https://app.notion.com/41eca87ec6a4818fade7dce5ad1d44b7",
+   "余额": 6152.1,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -18,
+   "项目": "夜宵"
+  },
+  {
+   "createdTime": "2026-11-21 03:25:52Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-21",
+   "id": "41fca87e-c6a4-81c9-8321-e1f8ca0fc0b7",
+   "notion_record_created_at": {
+    "user_local": "2026-11-21T11:25:52.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-21T03:25:52.000Z"
+   },
+   "url": "https://app.notion.com/41fca87ec6a481c98321e1f8ca0fc0b7",
+   "余额": 6140.66,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -11.44,
+   "项目": "午饭"
+  },
+  {
+   "createdTime": "2026-11-22 04:40:27Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-22",
+   "id": "420ca87e-c6a4-8168-b841-db8ecff9e004",
+   "notion_record_created_at": {
+    "user_local": "2026-11-22T12:40:27.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-22T04:40:27.000Z"
+   },
+   "url": "https://app.notion.com/420ca87ec6a48168b841db8ecff9e004",
+   "余额": 6087.76,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -9.9,
+   "项目": "午饭"
+  },
+  {
+   "createdTime": "2026-11-23 01:23:20Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-23",
+   "id": "421ca87e-c6a4-81ae-8ea5-c38c003d68ba",
+   "notion_record_created_at": {
+    "user_local": "2026-11-23T09:23:20.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-23T01:23:20.000Z"
+   },
+   "url": "https://app.notion.com/421ca87ec6a481ae8ea5c38c003d68ba",
+   "余额": 6026.8,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -2,
+   "项目": "早餐食堂鸡蛋 2 个"
+  },
+  {
+   "createdTime": "2026-11-23 04:51:08Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-23",
+   "id": "421ca87e-c6a4-8140-a539-cbb25beb2c9b",
+   "notion_record_created_at": {
+    "user_local": "2026-11-23T12:51:08.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-23T04:51:08.000Z"
+   },
+   "url": "https://app.notion.com/421ca87ec6a48140a539cbb25beb2c9b",
+   "余额": 6016.8,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -10,
+   "项目": "午饭（放纵餐）"
+  },
+  {
+   "createdTime": "2026-11-23 05:02:33Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-23",
+   "id": "421ca87e-c6a4-819e-ad19-eeb884f558b8",
+   "notion_record_created_at": {
+    "user_local": "2026-11-23T13:02:33.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-23T05:02:33.000Z"
+   },
+   "url": "https://app.notion.com/421ca87ec6a4819ead19eeb884f558b8",
+   "余额": 5908.9,
+   "分类": "数码",
+   "账户": "农信",
+   "金额": -107.9,
+   "项目": "游戏手柄（辉光白+接收器）"
+  },
+  {
+   "createdTime": "2026-11-23 09:33:58Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-23",
+   "id": "421ca87e-c6a4-818a-bcce-d000424dcb71",
+   "notion_record_created_at": {
+    "user_local": "2026-11-23T17:33:58.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-23T09:33:58.000Z"
+   },
+   "url": "https://app.notion.com/421ca87ec6a4818abcced000424dcb71",
+   "余额": 5892.3,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -16.6,
+   "项目": "晚饭"
+  },
+  {
+   "createdTime": "2026-11-23 09:52:59Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-23",
+   "id": "421ca87e-c6a4-81c8-bfec-e0e240d18cb3",
+   "notion_record_created_at": {
+    "user_local": "2026-11-23T17:52:59.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-23T09:52:59.000Z"
+   },
+   "url": "https://app.notion.com/421ca87ec6a481c8bfece0e240d18cb3",
+   "余额": 5888.8,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -3.5,
+   "项目": "雪糕"
+  },
+  {
+   "createdTime": "2026-11-24 04:40:30Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-23",
+   "id": "422ca87e-c6a4-81ce-bb6b-c15815f8f95c",
+   "notion_record_created_at": {
+    "user_local": "2026-11-24T12:40:30.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-24T04:40:30.000Z"
+   },
+   "url": "https://app.notion.com/422ca87ec6a481cebb6bc15815f8f95c",
+   "余额": 5878.9,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -9.9,
+   "项目": "饼干"
+  },
+  {
+   "createdTime": "2026-11-24 04:45:54Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-23",
+   "id": "422ca87e-c6a4-81b6-af94-ec920d148e66",
+   "notion_record_created_at": {
+    "user_local": "2026-11-24T12:45:54.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-24T04:45:54.000Z"
+   },
+   "url": "https://app.notion.com/422ca87ec6a481b6af94ec920d148e66",
+   "余额": 5858.88,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -8.5,
+   "项目": "夜宵"
+  },
+  {
+   "createdTime": "2026-11-24 04:48:50Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-23",
+   "id": "422ca87e-c6a4-814b-812e-c223dc48881e",
+   "notion_record_created_at": {
+    "user_local": "2026-11-24T12:48:50.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-24T04:48:50.000Z"
+   },
+   "url": "https://app.notion.com/422ca87ec6a4814b812ec223dc48881e",
+   "余额": 5854.38,
+   "分类": "学习",
+   "账户": "微信",
+   "金额": -4.5,
+   "项目": "打印费"
+  },
+  {
+   "createdTime": "2026-11-24 04:40:30Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-24",
+   "id": "422ca87e-c6a4-81e4-8425-c6d6e0685da7",
+   "notion_record_created_at": {
+    "user_local": "2026-11-24T12:40:30.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-24T04:40:30.000Z"
+   },
+   "url": "https://app.notion.com/422ca87ec6a481e48425c6d6e0685da7",
+   "余额": 5867.38,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -11.52,
+   "项目": "午饭（外卖）"
+  },
+  {
+   "createdTime": "2026-11-24 09:04:02Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-24",
+   "id": "422ca87e-c6a4-81a2-8d5a-cfbafcde7889",
+   "notion_record_created_at": {
+    "user_local": "2026-11-24T17:04:02.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-24T09:04:02.000Z"
+   },
+   "url": "https://app.notion.com/422ca87ec6a481a28d5acfbafcde7889",
+   "余额": 5841.89,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -12.49,
+   "项目": "晚饭"
+  },
+  {
+   "createdTime": "2026-11-24 09:15:59Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-24",
+   "id": "422ca87e-c6a4-8179-9ceb-e82fedebf3dc",
+   "notion_record_created_at": {
+    "user_local": "2026-11-24T17:15:59.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-24T09:15:59.000Z"
+   },
+   "url": "https://app.notion.com/422ca87ec6a481799cebe82fedebf3dc",
+   "余额": 5841.89,
+   "分类": "其他",
+   "账户": "中农",
+   "金额": 2450,
+   "项目": "助学金到账（本学期）"
+  },
+  {
+   "createdTime": "2026-11-24 13:48:53Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-24",
+   "id": "422ca87e-c6a4-8126-bd47-e9fb9fb59855",
+   "notion_record_created_at": {
+    "user_local": "2026-11-24T21:48:53.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-24T13:48:53.000Z"
+   },
+   "url": "https://app.notion.com/422ca87ec6a48126bd47e9fb9fb59855",
+   "余额": 5807.59,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -16.3,
+   "项目": "夜宵"
+  },
+  {
+   "createdTime": "2026-11-24 13:48:53Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-24",
+   "id": "422ca87e-c6a4-8186-bcb8-f6e4b167bef9",
+   "notion_record_created_at": {
+    "user_local": "2026-11-24T21:48:53.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-24T13:48:53.000Z"
+   },
+   "url": "https://app.notion.com/422ca87ec6a48186bcb8f6e4b167bef9",
+   "余额": 5823.89,
+   "分类": "生活",
+   "账户": "微信",
+   "金额": -18,
+   "项目": "布洛芬缓释胶囊"
+  },
+  {
+   "createdTime": "2026-11-25 02:15:58Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-25",
+   "id": "423ca87e-c6a4-819c-9c40-e6ce47307457",
+   "notion_record_created_at": {
+    "user_local": "2026-11-25T10:15:58.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-25T02:15:58.000Z"
+   },
+   "url": "https://app.notion.com/423ca87ec6a4819c9c40e6ce47307457",
+   "余额": 5805.59,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -2,
+   "项目": "早餐（食堂鸡蛋 2 个 + 牛奶 1 盒）"
+  },
+  {
+   "createdTime": "2026-11-25 06:14:47Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-25",
+   "id": "423ca87e-c6a4-81e4-b6d8-ebb7fe9164a3",
+   "notion_record_created_at": {
+    "user_local": "2026-11-25T14:14:47.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-25T06:14:47.000Z"
+   },
+   "url": "https://app.notion.com/423ca87ec6a481e4b6d8ebb7fe9164a3",
+   "余额": 5793.99,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -11.6,
+   "项目": "午饭"
+  },
+  {
+   "createdTime": "2026-11-26 03:27:48Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-25",
+   "id": "424ca87e-c6a4-8134-b697-e0a8a2e16d39",
+   "notion_record_created_at": {
+    "user_local": "2026-11-26T11:27:48.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-26T03:27:48.000Z"
+   },
+   "url": "https://app.notion.com/424ca87ec6a48134b697e0a8a2e16d39",
+   "余额": 5748.84,
+   "分类": "其他",
+   "账户": "其他",
+   "金额": 0.65,
+   "项目": "Buff 收入"
+  },
+  {
+   "createdTime": "2026-11-26 03:27:48Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-25",
+   "id": "424ca87e-c6a4-8185-ab9b-fe57e87be4ab",
+   "notion_record_created_at": {
+    "user_local": "2026-11-26T11:27:48.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-26T03:27:48.000Z"
+   },
+   "url": "https://app.notion.com/424ca87ec6a48185ab9bfe57e87be4ab",
+   "余额": 5748.19,
+   "分类": "餐饮",
+   "账户": "农信",
+   "金额": -17.9,
+   "项目": "餐食（11-25）"
+  },
+  {
+   "createdTime": "2026-11-26 03:27:48Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-25",
+   "id": "424ca87e-c6a4-81a6-9aab-eee8aa453edf",
+   "notion_record_created_at": {
+    "user_local": "2026-11-26T11:27:48.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-26T03:27:48.000Z"
+   },
+   "url": "https://app.notion.com/424ca87ec6a481a69aabeee8aa453edf",
+   "余额": 5766.09,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -27.9,
+   "项目": "餐食（11-25）"
+  },
+  {
+   "createdTime": "2026-11-26 04:04:10Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-26",
+   "id": "424ca87e-c6a4-8136-9793-cac8d349cc21",
+   "notion_record_created_at": {
+    "user_local": "2026-11-26T12:04:10.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-26T04:04:10.000Z"
+   },
+   "url": "https://app.notion.com/424ca87ec6a481369793cac8d349cc21",
+   "余额": 5736.36,
+   "分类": "餐饮",
+   "账户": "农信",
+   "金额": -12.48,
+   "项目": "午饭"
+  },
+  {
+   "createdTime": "2026-11-26 16:12:51Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-26",
+   "id": "424ca87e-c6a4-8117-b9ff-dea08f3bdbc5",
+   "notion_record_created_at": {
+    "user_local": "2026-11-27T00:12:51.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-26T16:12:51.000Z"
+   },
+   "url": "https://app.notion.com/424ca87ec6a48117b9ffdea08f3bdbc5",
+   "余额": 5723.06,
+   "分类": "餐饮",
+   "账户": "农信",
+   "金额": -13.3,
+   "项目": "晚饭（美团）"
+  },
+  {
+   "createdTime": "2026-11-26 16:12:51Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-26",
+   "id": "424ca87e-c6a4-818b-a145-d64e9feafe00",
+   "notion_record_created_at": {
+    "user_local": "2026-11-27T00:12:51.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-26T16:12:51.000Z"
+   },
+   "url": "https://app.notion.com/424ca87ec6a4818ba145d64e9feafe00",
+   "余额": 5718.96,
+   "分类": "生活",
+   "账户": "农信",
+   "金额": -4.1,
+   "项目": "超市购物（本客超市）"
+  },
+  {
+   "createdTime": "2026-11-27 01:56:08Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-27",
+   "id": "425ca87e-c6a4-81a9-994b-c9cbe6df55a9",
+   "notion_record_created_at": {
+    "user_local": "2026-11-27T09:56:08.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-27T01:56:08.000Z"
+   },
+   "url": "https://app.notion.com/425ca87ec6a481a9994bc9cbe6df55a9",
+   "余额": 5702.46,
+   "分类": "学习",
+   "账户": "农信",
+   "金额": -16.5,
+   "项目": "打印费"
+  },
+  {
+   "createdTime": "2026-11-27 03:26:37Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-27",
+   "id": "425ca87e-c6a4-8135-8513-eb92328a248a",
+   "notion_record_created_at": {
+    "user_local": "2026-11-27T11:26:37.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-27T03:26:37.000Z"
+   },
+   "url": "https://app.notion.com/425ca87ec6a481358513eb92328a248a",
+   "余额": 5692.46,
+   "分类": "餐饮",
+   "账户": "农信",
+   "金额": -10,
+   "项目": "午饭"
+  },
+  {
+   "createdTime": "2026-11-28 05:56:02Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-27",
+   "id": "426ca87e-c6a4-8172-bbdb-d0f2f077b032",
+   "notion_record_created_at": {
+    "user_local": "2026-11-28T13:56:02.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-28T05:56:02.000Z"
+   },
+   "url": "https://app.notion.com/426ca87ec6a48172bbdbd0f2f077b032",
+   "余额": 5651.11,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -0.6,
+   "项目": "晚饭"
+  },
+  {
+   "createdTime": "2026-11-28 05:56:02Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-27",
+   "id": "426ca87e-c6a4-817d-90af-e7c217fbb36e",
+   "notion_record_created_at": {
+    "user_local": "2026-11-28T13:56:02.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-28T05:56:02.000Z"
+   },
+   "url": "https://app.notion.com/426ca87ec6a4817d90afe7c217fbb36e",
+   "余额": 5651.71,
+   "分类": "餐饮",
+   "账户": "农信",
+   "金额": -40.75,
+   "项目": "晚饭"
+  },
+  {
+   "createdTime": "2026-11-28 07:18:42Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-28",
+   "id": "426ca87e-c6a4-8121-94f4-dc2f1095ab4b",
+   "notion_record_created_at": {
+    "user_local": "2026-11-28T15:18:42.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-28T07:18:42.000Z"
+   },
+   "url": "https://app.notion.com/426ca87ec6a4812194f4dc2f1095ab4b",
+   "余额": 5640.21,
+   "分类": "学习",
+   "账户": "农信",
+   "金额": -10.9,
+   "项目": "打印费"
+  },
+  {
+   "createdTime": "2026-11-28 09:02:55Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-28",
+   "id": "426ca87e-c6a4-81bb-839e-d8adb4c9b607",
+   "notion_record_created_at": {
+    "user_local": "2026-11-28T17:02:55.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-28T09:02:55.000Z"
+   },
+   "url": "https://app.notion.com/426ca87ec6a481bb839ed8adb4c9b607",
+   "余额": 5626.21,
+   "分类": "餐饮",
+   "账户": "农信",
+   "金额": -14,
+   "项目": "晚饭（面）"
+  },
+  {
+   "createdTime": "2026-11-28 09:25:24Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-28",
+   "id": "426ca87e-c6a4-81ed-8163-c73594abd66e",
+   "notion_record_created_at": {
+    "user_local": "2026-11-28T17:25:24.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-28T09:25:24.000Z"
+   },
+   "url": "https://app.notion.com/426ca87ec6a481ed8163c73594abd66e",
+   "余额": 5591.31,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -34.9,
+   "项目": "小零食"
+  },
+  {
+   "createdTime": "2026-11-28 11:49:56Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-28",
+   "id": "426ca87e-c6a4-81ef-8b2e-f834bec3dbc6",
+   "notion_record_created_at": {
+    "user_local": "2026-11-28T19:49:56.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-28T11:49:56.000Z"
+   },
+   "url": "https://app.notion.com/426ca87ec6a481ef8b2ef834bec3dbc6",
+   "余额": 5581.31,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -10,
+   "项目": "夜宵"
+  },
+  {
+   "createdTime": "2026-11-28 12:03:53Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-28",
+   "id": "426ca87e-c6a4-819a-a9f6-dcbd94ae6bcb",
+   "notion_record_created_at": {
+    "user_local": "2026-11-28T20:03:53.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-28T12:03:53.000Z"
+   },
+   "url": "https://app.notion.com/426ca87ec6a4819aa9f6dcbd94ae6bcb",
+   "余额": 5577.31,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -4,
+   "项目": "水果"
+  },
+  {
+   "createdTime": "2026-11-28 14:39:23Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-28",
+   "id": "426ca87e-c6a4-811d-b1bd-d5f652db291e",
+   "notion_record_created_at": {
+    "user_local": "2026-11-28T22:39:23.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-28T14:39:23.000Z"
+   },
+   "url": "https://app.notion.com/426ca87ec6a4811db1bdd5f652db291e",
+   "余额": 5566.84,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -10.47,
+   "项目": "夜宵"
+  },
+  {
+   "createdTime": "2026-11-29 00:01:10Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-29",
+   "id": "427ca87e-c6a4-8112-bafc-fca6171d81b0",
+   "notion_record_created_at": {
+    "user_local": "2026-11-29T08:01:10.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-29T00:01:10.000Z"
+   },
+   "url": "https://app.notion.com/427ca87ec6a48112bafcfca6171d81b0",
+   "余额": 5562.84,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -4,
+   "项目": "早餐"
+  },
+  {
+   "createdTime": "2026-11-29 00:07:24Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-29",
+   "id": "427ca87e-c6a4-815a-9961-f21363390d65",
+   "notion_record_created_at": {
+    "user_local": "2026-11-29T08:07:24.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-29T00:07:24.000Z"
+   },
+   "url": "https://app.notion.com/427ca87ec6a4815a9961f21363390d65",
+   "余额": 5560.84,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -2,
+   "项目": "包子"
+  },
+  {
+   "createdTime": "2026-11-29 00:18:02Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-29",
+   "id": "427ca87e-c6a4-81b7-8862-eaf17e409731",
+   "notion_record_created_at": {
+    "user_local": "2026-11-29T08:18:02.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-29T00:18:02.000Z"
+   },
+   "url": "https://app.notion.com/427ca87ec6a481b78862eaf17e409731",
+   "余额": 5560.14,
+   "分类": "学习",
+   "账户": "微信",
+   "金额": -0.7,
+   "项目": "打印费"
+  },
+  {
+   "createdTime": "2026-11-29 00:44:39Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-29",
+   "id": "427ca87e-c6a4-81f1-8bc9-db2f68cc9709",
+   "notion_record_created_at": {
+    "user_local": "2026-11-29T08:44:39.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-29T00:44:39.000Z"
+   },
+   "url": "https://app.notion.com/427ca87ec6a481f18bc9db2f68cc9709",
+   "余额": 5555.79,
+   "分类": "学习",
+   "账户": "微信",
+   "金额": -4.35,
+   "项目": "打印费"
+  },
+  {
+   "createdTime": "2026-11-29 03:27:26Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-29",
+   "id": "427ca87e-c6a4-813e-987f-df1b6afa1897",
+   "notion_record_created_at": {
+    "user_local": "2026-11-29T11:27:26.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-29T03:27:26.000Z"
+   },
+   "url": "https://app.notion.com/427ca87ec6a4813e987fdf1b6afa1897",
+   "余额": 5544.39,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -11.4,
+   "项目": "午饭"
+  },
+  {
+   "createdTime": "2026-11-29 04:22:31Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-29",
+   "id": "427ca87e-c6a4-816c-a14c-c55a0aa305d6",
+   "notion_record_created_at": {
+    "user_local": "2026-11-29T12:22:31.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-29T04:22:31.000Z"
+   },
+   "url": "https://app.notion.com/427ca87ec6a4816ca14cc55a0aa305d6",
+   "余额": 5531.49,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -12.9,
+   "项目": "咖啡"
+  },
+  {
+   "createdTime": "2026-11-29 05:58:42Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-29",
+   "id": "427ca87e-c6a4-8168-bca2-ea04b141db8e",
+   "notion_record_created_at": {
+    "user_local": "2026-11-29T13:58:42.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-29T05:58:42.000Z"
+   },
+   "url": "https://app.notion.com/427ca87ec6a48168bca2ea04b141db8e",
+   "余额": 5639.39,
+   "分类": "数码",
+   "账户": "微信",
+   "金额": 107.9,
+   "项目": "手柄退款"
+  },
+  {
+   "createdTime": "2026-11-29 08:55:23Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-29",
+   "id": "427ca87e-c6a4-813a-8d36-c953e2541193",
+   "notion_record_created_at": {
+    "user_local": "2026-11-29T16:55:23.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-29T08:55:23.000Z"
+   },
+   "url": "https://app.notion.com/427ca87ec6a4813a8d36c953e2541193",
+   "余额": 5629.49,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -9.9,
+   "项目": "晚饭"
+  },
+  {
+   "createdTime": "2026-11-29 10:57:35Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-29",
+   "id": "427ca87e-c6a4-81cf-aa6f-fe7f1d1b28f8",
+   "notion_record_created_at": {
+    "user_local": "2026-11-29T18:57:35.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-29T10:57:35.000Z"
+   },
+   "url": "https://app.notion.com/427ca87ec6a481cfaa6ffe7f1d1b28f8",
+   "余额": 5628.44,
+   "分类": "学习",
+   "账户": "微信",
+   "金额": -1.05,
+   "项目": "打印费"
+  },
+  {
+   "createdTime": "2026-11-29 13:01:04Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-29",
+   "id": "427ca87e-c6a4-81a1-ab60-c45cbd5364ee",
+   "notion_record_created_at": {
+    "user_local": "2026-11-29T21:01:04.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-29T13:01:04.000Z"
+   },
+   "url": "https://app.notion.com/427ca87ec6a481a1ab60c45cbd5364ee",
+   "余额": 5622.64,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -5.8,
+   "项目": "夜宵"
+  },
+  {
+   "createdTime": "2026-11-30 09:23:30Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-30",
+   "id": "428ca87e-c6a4-8122-88ba-c0e189cda0ac",
+   "notion_record_created_at": {
+    "user_local": "2026-11-30T17:23:30.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-30T09:23:30.000Z"
+   },
+   "url": "https://app.notion.com/428ca87ec6a4812288bac0e189cda0ac",
+   "余额": 5612.64,
+   "分类": "生活",
+   "账户": "微信",
+   "金额": -10,
+   "项目": "水费"
+  },
+  {
+   "createdTime": "2026-11-30 11:16:46Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-30",
+   "id": "428ca87e-c6a4-81f1-951d-d30dc36772bf",
+   "notion_record_created_at": {
+    "user_local": "2026-11-30T19:16:46.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-30T11:16:46.000Z"
+   },
+   "url": "https://app.notion.com/428ca87ec6a481f1951dd30dc36772bf",
+   "余额": 5597.64,
+   "分类": "餐饮",
+   "账户": "支付宝",
+   "金额": -15,
+   "项目": "晚饭"
+  },
+  {
+   "createdTime": "2026-11-30 11:19:48Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-30",
+   "id": "428ca87e-c6a4-810d-a323-fb7157dec6f4",
+   "notion_record_created_at": {
+    "user_local": "2026-11-30T19:19:48.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-30T11:19:48.000Z"
+   },
+   "url": "https://app.notion.com/428ca87ec6a4810da323fb7157dec6f4",
+   "余额": 5587.74,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -9.9,
+   "项目": "蛋糕"
+  },
+  {
+   "createdTime": "2026-11-30 11:29:49Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-11-30",
+   "id": "428ca87e-c6a4-81b8-929e-e7d4dcc7d7a6",
+   "notion_record_created_at": {
+    "user_local": "2026-11-30T19:29:49.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-30T11:29:49.000Z"
+   },
+   "url": "https://app.notion.com/428ca87ec6a481b8929ee7d4dcc7d7a6",
+   "余额": 5569.74,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -18,
+   "项目": "烤串"
+  },
+  {
+   "createdTime": "2026-11-30 18:23:03Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-12-01",
+   "id": "428ca87e-c6a4-8182-9338-e62b4ce20354",
+   "notion_record_created_at": {
+    "user_local": "2026-12-01T02:23:03.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-11-30T18:23:03.000Z"
+   },
+   "url": "https://app.notion.com/428ca87ec6a481829338e62b4ce20354",
+   "余额": 5543.67,
+   "分类": "生活",
+   "账户": "微信",
+   "金额": -26.07,
+   "项目": "鼻撑和口呼吸纠正带"
+  },
+  {
+   "createdTime": "2026-12-01 03:14:31Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-12-01",
+   "id": "429ca87e-c6a4-8161-a140-c973a4abdf22",
+   "notion_record_created_at": {
+    "user_local": "2026-12-01T11:14:31.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-12-01T03:14:31.000Z"
+   },
+   "url": "https://app.notion.com/429ca87ec6a48161a140c973a4abdf22",
+   "余额": 5536.77,
+   "分类": "学习",
+   "账户": "微信",
+   "金额": -0.9,
+   "项目": "打印"
+  },
+  {
+   "createdTime": "2026-12-01 03:14:31Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-12-01",
+   "id": "429ca87e-c6a4-81cd-8c95-f5dee4443f96",
+   "notion_record_created_at": {
+    "user_local": "2026-12-01T11:14:31.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-12-01T03:14:31.000Z"
+   },
+   "url": "https://app.notion.com/429ca87ec6a481cd8c95f5dee4443f96",
+   "余额": 5537.67,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -6,
+   "项目": "早饭"
+  },
+  {
+   "createdTime": "2026-12-01 07:41:55Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-12-01",
+   "id": "429ca87e-c6a4-817f-975e-d7f7600cf015",
+   "notion_record_created_at": {
+    "user_local": "2026-12-01T15:41:55.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-12-01T07:41:55.000Z"
+   },
+   "url": "https://app.notion.com/429ca87ec6a4817f975ed7f7600cf015",
+   "余额": 5532.27,
+   "分类": "生活",
+   "账户": "支付宝",
+   "金额": -4.5,
+   "项目": "洗衣服"
+  },
+  {
+   "createdTime": "2026-12-01 12:10:46Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-12-01",
+   "id": "429ca87e-c6a4-812b-9a33-cdc064a95129",
+   "notion_record_created_at": {
+    "user_local": "2026-12-01T20:10:46.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-12-01T12:10:46.000Z"
+   },
+   "url": "https://app.notion.com/429ca87ec6a4812b9a33cdc064a95129",
+   "余额": 5522.27,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -10,
+   "项目": "午饭"
+  },
+  {
+   "createdTime": "2026-12-01 12:20:11Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-12-01",
+   "id": "429ca87e-c6a4-81e5-9ffe-fd518d712e7e",
+   "notion_record_created_at": {
+    "user_local": "2026-12-01T20:20:11.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-12-01T12:20:11.000Z"
+   },
+   "url": "https://app.notion.com/429ca87ec6a481e59ffefd518d712e7e",
+   "余额": 5507.4,
+   "分类": "餐饮",
+   "账户": "微信",
+   "金额": -14.87,
+   "项目": "晚饭"
+  },
+  {
+   "createdTime": "2026-12-01 13:48:21Z",
+   "date:日期:end": null,
+   "date:日期:is_datetime": 0,
+   "date:日期:start": "2026-12-01",
+   "id": "429ca87e-c6a4-813c-ac06-d5df4d49d7a6",
+   "notion_record_created_at": {
+    "user_local": "2026-12-01T21:48:21.000+08:00",
+    "user_timezone": "Asia/Shanghai",
+    "utc": "2026-12-01T13:48:21.000Z"
+   },
+   "url": "https://app.notion.com/429ca87ec6a4813cac06d5df4d49d7a6",
+   "余额": 5482.4,
+   "分类": "生活",
+   "账户": "微信",
+   "金额": -25,
+   "项目": "电费"
+  }
+ ]
+}
